@@ -68,6 +68,7 @@ The Mac Mini result matters because it did not just rediscover the same exact re
 
 ## Acknowledgments
 
+- [Trevin Peterson](https://github.com/trevin-creator) - [autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx) MLX port this tree was derived from
 - [Andrej Karpathy](https://github.com/karpathy) - autoresearch and nanochat
 - [scasella/nanochat-mlx](https://github.com/scasella/nanochat-mlx) - MLX GPT and optimizer reference
 - [awni/picochat](https://github.com/awni/picochat) - MLX training patterns
